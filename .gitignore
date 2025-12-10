@@ -1,0 +1,16 @@
+**__pycache__**
+**attn_weights**
+**attn_maps**
+**lm-evaluation-harness**
+**runs**
+**wandb**
+**.vscode**
+frames
+MMaDA
+FUDOKI
+preview-videos
+*.ipynb
+vid-imgs
+heatmaps_db
+*.pt
+_*
