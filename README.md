@@ -1,5 +1,5 @@
 # Attention Sinks in Diffusion Language Models
-[![arXiv](https://img.shields.io/badge/arXiv-2510.15731-red.svg)](https://arxiv.org/abs/2510.15731)
+[![arXiv](https://img.shields.io/badge/arXiv-2510.15731-red.svg)](https://arxiv.org/abs/2510.15731) [![Hugging Face](https://img.shields.io/badge/-HuggingFace-3B4252?style=flat&logo=huggingface)](https://huggingface.co/papers/2510.15731)
 
 We explore **attention sinks** and their diverse manifestations in **Diffusion Language Models**, an emerging paradigm in text-generation.
 
